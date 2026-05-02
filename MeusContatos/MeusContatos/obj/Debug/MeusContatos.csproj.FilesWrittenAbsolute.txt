@@ -1,0 +1,8 @@
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/obj/Debug/.NETFramework,Version=v4.5.AssemblyAttribute.cs
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/obj/Debug/MeusContatos.frmPrincipal.resources
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/obj/Debug/MeusContatos.Properties.Resources.resources
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/bin/Debug/MeusContatos.exe.config
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/bin/Debug/MeusContatos.exe.mdb
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/bin/Debug/MeusContatos.exe
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/obj/Debug/MeusContatos.exe
+/home/estifer/Dev/Projetos/MIcrolins/MeusContatos/MeusContatos/MeusContatos/obj/Debug/MeusContatos.exe.mdb
